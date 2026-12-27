@@ -16,7 +16,8 @@ npm i @fastify/accepts-serializer
 
 | Plugin version | Fastify version |
 | ---------------|-----------------|
-| `>=6.x`        | `^5.x`          |
+| `>=7.x`        | `^6.x`          |
+| `^6.x`         | `^5.x`          |
 | `^5.x`         | `^4.x`          |
 | `>=3.x <5.x`   | `^3.x`          |
 | `^2.x`         | `^2.x`          |
