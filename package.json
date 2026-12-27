@@ -54,7 +54,7 @@
   "devDependencies": {
     "c8": "^12.0.0",
     "eslint": "^9.17.0",
-    "fastify": "^5.0.0",
+    "fastify": "^6.0.0-rc.0",
     "msgpack5": "^6.0.2",
     "neostandard": "^0.13.0",
     "protobufjs": "^8.0.0",
@@ -62,8 +62,8 @@
     "yamljs": "^0.3.0"
   },
   "dependencies": {
-    "@fastify/accepts": "^5.0.0",
-    "fastify-plugin": "^6.0.0",
+    "@fastify/accepts": "^6.0.0-rc.0",
+    "fastify-plugin": "^7.0.0-rc.0",
     "toad-cache": "^3.7.0"
   },
   "publishConfig": {

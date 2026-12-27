@@ -69,7 +69,7 @@ function fastifyAcceptsSerializer (fastify, options, next) {
 }
 
 module.exports = fp(fastifyAcceptsSerializer, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/accepts-serializer'
 })
 module.exports.default = fastifyAcceptsSerializer
